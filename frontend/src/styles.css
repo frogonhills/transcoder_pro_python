@@ -1,0 +1,5 @@
+html, body, #root { height: 100%; margin: 0; }
+* { box-sizing: border-box; }
+body { background: #fafafa; color: #111; }
+button { cursor: pointer; }
+input[type="file"] { padding: 6px 0; }
